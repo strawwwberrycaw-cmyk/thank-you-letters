@@ -81,11 +81,11 @@ const SITE_CONFIG = {
 
 const PEOPLE = [
   {
-    name: "Friend 1",
-    photo: "",
+    name: "Abel",
+    photo: "photos/01-abel.jpg",
     miniPhoto: "",
     message:
-      "i just wanna remind you that you have the purest heart and the best sense of humor ever. honestly, i feel so lucky to be close to someone as kind and fun as you. thank you for making ordinary days feel lighter. keep shining, you deserve all the happiness in this world!",
+      "thank you so much for being such a funny, active, and endlessly kind friend! you always bring so much bright energy wherever you go and never fail to make everyone around you smile. i'm genuinely grateful to have you in my life—never lose that warm, lively spirit of yours!",
   },
   {
     name: "Friend 2",
