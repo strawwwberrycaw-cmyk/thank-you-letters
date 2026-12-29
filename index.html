@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -23,8 +23,8 @@
   </svg>
 
   <!-- ============ FLOATING MUSIC PLAYER ============ -->
-  <aside class="music-widget" id="musicWidget" data-state="idle" aria-label="Pemutar musik">
-    <button class="music-btn" id="musicToggle" type="button" aria-label="Putar musik">
+  <aside class="music-widget" id="musicWidget" data-state="idle" aria-label="Music player">
+    <button class="music-btn" id="musicToggle" type="button" aria-label="Play music">
       <span class="music-btn__ring" aria-hidden="true"></span>
       <svg class="ico-note" viewBox="0 0 24 24" aria-hidden="true">
         <path d="M9 18a3 3 0 1 1-2-2.83V6l11-2v9.17A3 3 0 1 1 16 13V6.5l-7 1.27V18z" fill="currentColor"/>
@@ -165,7 +165,7 @@
         <span class="heart-cap heart-cap--br" id="capBR">flowers!</span>
 
         <!-- Ornate Lace Heart Frame with Portrait -->
-        <button class="lace-heart-wrap" id="openFromHeart" type="button" aria-label="Buka ucapan">
+        <button class="lace-heart-wrap" id="openFromHeart" type="button" aria-label="Open letters">
           <!-- Ornate scalloped lace doily SVG behind the clipped photo -->
           <svg class="lace-heart-svg" viewBox="0 0 360 340" aria-hidden="true">
             <defs>
@@ -203,11 +203,11 @@
   </main>
 
   <!-- ============ SCREEN 2: SLIDE DECK (25 COQUETTE SCRAPBOOK SLIDES) ============ -->
-  <section class="screen screen--slides" id="slidesScreen" aria-label="Daftar ucapan" hidden>
+  <section class="screen screen--slides" id="slidesScreen" aria-label="Letters deck" hidden>
     <!-- Soft pastel background orbs -->
     <div class="slides-bg" aria-hidden="true"></div>
     <!-- Top bar (tiny back-to-cover link) -->
-    <button class="back-cover-btn" id="backToCoverBtn" type="button" aria-label="Kembali ke cover">
+    <button class="back-cover-btn" id="backToCoverBtn" type="button" aria-label="Back to cover">
       ← Cover
     </button>
     <!-- Slide viewport -->
@@ -217,16 +217,16 @@
       </div>
     </div>
     <!-- Bottom floating navigation dock -->
-    <nav class="deck-nav" aria-label="Navigasi slide">
-      <button class="nav-pill nav-pill--arrow" id="prevBtn" type="button" aria-label="Slide sebelumnya">
+    <nav class="deck-nav" aria-label="Slide navigation">
+      <button class="nav-pill nav-pill--arrow" id="prevBtn" type="button" aria-label="Previous slide">
         ←
       </button>
-      <button class="nav-pill nav-pill--index" id="openIndexBtn" type="button" aria-label="Cari nama">
+      <button class="nav-pill nav-pill--index" id="openIndexBtn" type="button" aria-label="Find name">
         <span class="nav-counter" id="slideCounter">1 / 25</span>
         <span class="nav-dot" aria-hidden="true">·</span>
-        <span class="nav-search-label">Cari Nama</span>
+        <span class="nav-search-label">Find Name</span>
       </button>
-      <button class="nav-pill nav-pill--arrow" id="nextBtn" type="button" aria-label="Slide berikutnya">
+      <button class="nav-pill nav-pill--arrow" id="nextBtn" type="button" aria-label="Next slide">
         →
       </button>
     </nav>
@@ -239,12 +239,12 @@
       <div class="index-modal__head">
         <div>
           <p class="index-eyebrow">Find your letter</p>
-          <h2 class="index-title" id="indexModalTitle">Daftar Nama</h2>
+          <h2 class="index-title" id="indexModalTitle">Friends List</h2>
         </div>
-        <button class="index-close" type="button" data-close-modal aria-label="Tutup">×</button>
+        <button class="index-close" type="button" data-close-modal aria-label="Close">×</button>
       </div>
       <div class="index-search-wrap">
-        <input type="search" id="nameSearchInput" placeholder="Ketik nama teman..." autocomplete="off">
+        <input type="search" id="nameSearchInput" placeholder="Type a friend's name..." autocomplete="off">
       </div>
       <div class="index-list" id="nameIndexList" role="list"></div>
     </div>
