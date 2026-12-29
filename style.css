@@ -515,14 +515,14 @@ img {
 .cover-bottom {
   position: relative;
   flex: 1 0 auto;
-  min-height: 490px;
-  padding: 46px 20px 44px;
+  min-height: 580px;
+  padding: 72px 20px 48px;
   margin-top: -16px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 22px;
   background:
     radial-gradient(ellipse 68% 60% at 50% 62%, rgba(255, 214, 184, 0.72) 0%, rgba(255, 190, 206, 0) 70%),
     radial-gradient(ellipse 80% 55% at 15% 28%, rgba(247, 178, 194, 0.75) 0%, transparent 65%),
@@ -557,18 +557,18 @@ img {
   pointer-events: none;
 }
 
-.heart-cap--tl { top: 18%; left: clamp(16px, 9vw, 68px); }
-.heart-cap--tr { top: 18%; right: clamp(16px, 8vw, 62px); }
-.heart-cap--bl { bottom: 25%; left: clamp(20px, 12vw, 104px); }
-.heart-cap--br { bottom: 18%; right: clamp(18px, 11vw, 90px); }
+.heart-cap--tl { top: 14%; left: clamp(14px, 6vw, 48px); }
+.heart-cap--tr { top: 14%; right: clamp(14px, 6vw, 48px); }
+.heart-cap--bl { bottom: 20%; left: clamp(16px, 8vw, 72px); }
+.heart-cap--br { bottom: 16%; right: clamp(16px, 8vw, 72px); }
 
 /* Lace Heart Frame */
 .lace-heart-wrap {
   position: relative;
   z-index: 4;
-  width: min(74vw, 336px);
+  width: min(88vw, 430px);
   aspect-ratio: 360 / 340;
-  margin-top: 22px;
+  margin-top: 18px;
   padding: 0;
   display: grid;
   place-items: center;
@@ -589,7 +589,7 @@ img {
 
 .lace-heart-photo {
   position: relative;
-  width: 72%;
+  width: 78%;
   aspect-ratio: 1 / 0.94;
   margin-top: 2%;
   clip-path: url(#heartClip);
@@ -602,7 +602,7 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center 20%;
 }
 
 /* Cover CTA Button */
