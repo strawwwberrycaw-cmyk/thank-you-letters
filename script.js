@@ -280,13 +280,13 @@
   /* ---------------- Slide Rendering ---------------- */
   function buildPhotoHtml(person) {
     if (person.photo) {
-      return `<img src="${esc(person.photo)}" alt="Foto ${esc(person.name)}" loading="lazy" onerror="this.replaceWith(document.createTextNode(''))">`;
+      return `<img src="${esc(person.photo)}" alt="Photo of ${esc(person.name)}" loading="lazy" onerror="this.replaceWith(document.createTextNode(''))">`;
     }
     const init = (person.name || "?").trim().charAt(0).toUpperCase();
     return `
       <div class="photo-placeholder">
         <span class="photo-placeholder__init">${esc(init)}</span>
-        <span class="photo-placeholder__sub">slot foto · ${esc(person.name)}</span>
+        <span class="photo-placeholder__sub">photo slot · ${esc(person.name)}</span>
       </div>`;
   }
 
@@ -311,7 +311,7 @@
     // Closing slide after last person
     if (hasClosing && idx === peopleList.length) {
       deckStage.innerHTML = `
-        <article class="scrap-slide closing-slide ${dirClass}" aria-label="Penutup">
+        <article class="scrap-slide closing-slide ${dirClass}" aria-label="Closing">
           ${SVG_DOODLE}
           <div class="closing-photo">
             <img src="${esc(c.heartPhoto || "photos/cover-heart.jpg")}" alt="">
@@ -319,8 +319,8 @@
           <h2 class="closing-title">${esc(s.closingTitle || "Thank you, always ♡")}</h2>
           <p class="closing-msg">${esc(s.closingMessage || "")}</p>
           <div class="closing-actions">
-            <button class="closing-btn closing-btn--primary" type="button" id="closingToCover">← Kembali ke Cover</button>
-            <button class="closing-btn closing-btn--ghost" type="button" id="closingOpenIndex">Lihat Daftar Nama</button>
+            <button class="closing-btn closing-btn--primary" type="button" id="closingToCover">← Back to Cover</button>
+            <button class="closing-btn closing-btn--ghost" type="button" id="closingOpenIndex">View Friends List</button>
           </div>
         </article>`;
 
