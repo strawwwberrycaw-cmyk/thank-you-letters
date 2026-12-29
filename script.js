@@ -121,8 +121,10 @@
   setText("capBR", c.heartCaptionBottomRight);
   setText("coverCtaLabel", c.ctaLabel);
 
-  if (c.topPhoto) $("#coverTopImg").src = c.topPhoto;
-  if (c.heartPhoto) $("#coverHeartImg").src = c.heartPhoto;
+  const coverTopImg = $("#coverTopImg");
+  if (coverTopImg && c.topPhoto) coverTopImg.src = c.topPhoto;
+  const coverHeartImg = $("#coverHeartImg");
+  if (coverHeartImg && c.heartPhoto) coverHeartImg.src = c.heartPhoto;
 
   /* ---------------- Elements & State ---------------- */
   const coverScreen = $("#coverScreen");
