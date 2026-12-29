@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>For My Dear Friends — Thank You Letters</title>
+  <meta name="theme-color" content="#f5dbe1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22 fill=%22%23cf6f82%22%3E%E2%99%A1%3C/text%3E%3C/svg%3E">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Patrick+Hand&family=Pinyon+Script&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body class="view-cover">
+  <!-- SVG Defs reusable: heart clipPath, scalloped masks -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+        <path d="M0.5,0.92 C0.48,0.90 0.06,0.62 0.06,0.31 C0.06,0.13 0.20,0.03 0.34,0.03 C0.42,0.03 0.47,0.08 0.50,0.14 C0.53,0.08 0.58,0.03 0.66,0.03 C0.80,0.03 0.94,0.13 0.94,0.31 C0.94,0.62 0.52,0.90 0.5,0.92 Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- ============ FLOATING MUSIC PLAYER ============ -->
+  <aside class="music-widget" id="musicWidget" data-state="idle" aria-label="Pemutar musik">
+    <button class="music-btn" id="musicToggle" type="button" aria-label="Putar musik">
+      <span class="music-btn__ring" aria-hidden="true"></span>
+      <svg class="ico-note" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 18a3 3 0 1 1-2-2.83V6l11-2v9.17A3 3 0 1 1 16 13V6.5l-7 1.27V18z" fill="currentColor"/>
+      </svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="6" y="5" width="4" height="14" rx="1.2" fill="currentColor"/>
+        <rect x="14" y="5" width="4" height="14" rx="1.2" fill="currentColor"/>
+      </svg>
+    </button>
+    <div class="music-drawer" id="musicDrawer">
+      <div class="music-drawer__meta">
+        <span class="music-drawer__title" id="musicTitle">Our 2026 Song</span>
+        <span class="music-drawer__hint" id="musicHint">tap anywhere to play</span>
+      </div>
+      <label class="music-vol">
+        <span class="sr-only">Volume</span>
+        <input type="range" id="musicVolume" min="0" max="1" step="0.01" value="0.65">
+      </label>
+    </div>
+    <audio id="bgAudio" preload="auto" loop playsinline></audio>
+  </aside>
+
+  <!-- ============ SCREEN 1: COVER (SPLIT COQUETTE POSTCARD + LACE HEART) ============ -->
+  <main class="screen screen--cover is-active" id="coverScreen" aria-label="Cover">
+    <div class="cover-poster">
+      <!-- TOP HALF: Cream quilted paper -->
+      <section class="cover-top">
+        <!-- Cross-stitch corner filigree SVG -->
+        <svg class="cs-corner cs-corner--tl" viewBox="0 0 120 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+            <path stroke-dasharray="2 3.5" d="M12,108 L12,30 C12,18 20,12 32,12 L108,12"/>
+            <path stroke-dasharray="1.8 4" d="M22,92 C22,60 32,48 48,48 C62,48 64,62 54,68 C44,74 36,64 42,54"/>
+            <path stroke-dasharray="1.8 4" d="M92,22 C60,22 48,32 48,48 C48,62 62,64 68,54 C74,44 64,36 54,42"/>
+            <circle cx="12" cy="12" r="4" stroke-dasharray="1.5 2.5"/>
+            <path d="M19,19 l6,6 M25,19 l-6,6" stroke-width="1.2"/>
+            <path d="M35,19 l4,4 M39,19 l-4,4" stroke-width="1.1"/>
+            <path d="M19,35 l4,4 M23,35 l-4,4" stroke-width="1.1"/>
+            <path d="M78,12 l4,4 M82,12 l-4,4" stroke-width="1.1"/>
+            <path d="M12,78 l4,4 M16,78 l-4,4" stroke-width="1.1"/>
+          </g>
+        </svg>
+        <svg class="cs-corner cs-corner--tr" viewBox="0 0 120 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+            <path stroke-dasharray="2 3.5" d="M12,108 L12,30 C12,18 20,12 32,12 L108,12"/>
+            <path stroke-dasharray="1.8 4" d="M22,92 C22,60 32,48 48,48 C62,48 64,62 54,68 C44,74 36,64 42,54"/>
+            <path stroke-dasharray="1.8 4" d="M92,22 C60,22 48,32 48,48 C48,62 62,64 68,54 C74,44 64,36 54,42"/>
+            <circle cx="12" cy="12" r="4" stroke-dasharray="1.5 2.5"/>
+            <path d="M19,19 l6,6 M25,19 l-6,6" stroke-width="1.2"/>
+            <path d="M35,19 l4,4 M39,19 l-4,4" stroke-width="1.1"/>
+            <path d="M19,35 l4,4 M23,35 l-4,4" stroke-width="1.1"/>
+          </g>
+        </svg>
+
+        <!-- Silver 8-point starburst sparkles -->
+        <span class="starburst starburst--1" aria-hidden="true"></span>
+        <span class="starburst starburst--2" aria-hidden="true"></span>
+        <span class="starburst starburst--3" aria-hidden="true"></span>
+        <span class="starburst starburst--4" aria-hidden="true"></span>
+        <span class="starburst starburst--5" aria-hidden="true"></span>
+        <span class="starburst starburst--6" aria-hidden="true"></span>
+
+        <!-- Collage composition -->
+        <div class="cover-collage">
+          <!-- Tilted dusty-rose card -->
+          <div class="pink-card">
+            <svg class="pink-card__frame" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M26,18 C50,8 78,24 102,16 C126,8 152,22 178,16 C204,10 232,22 260,18 C278,16 286,28 282,46 C278,66 288,88 282,110 C276,132 288,156 278,174 C268,188 242,182 216,186 C188,190 158,178 128,186 C96,192 64,178 36,184 C18,186 12,172 16,154 C20,132 10,110 16,86 C22,62 12,38 26,18 Z"
+                fill="none" stroke="rgba(255,255,255,0.72)" stroke-width="1.6"/>
+            </svg>
+            <span class="pink-card__tiny pink-card__tiny--tr" id="coverTinyNote">2026!</span>
+            <div class="pink-card__script">
+              <span id="coverPinkTop">Thank You</span>
+              <span class="pink-card__script-sub" id="coverPinkBottom">Letters</span>
+            </div>
+            <span class="pink-card__by" id="coverPinkBy">by your friend.</span>
+            <span class="pink-card__tiny pink-card__tiny--bl">♡</span>
+          </div>
+
+          <!-- Top-right wink photo tucked beside pink card -->
+          <figure class="cover-photo-top">
+            <img id="coverTopImg" src="photos/cover-top.jpg" alt="Cover photo">
+          </figure>
+
+          <!-- White postcard in front -->
+          <div class="cover-postcard">
+            <div class="cover-postcard__left">
+              <p class="cp-to" id="coverToLabel">to my dear,</p>
+              <h1 class="cp-name" id="coverRecipient">My Friends</h1>
+              <div class="cp-mini-row">
+                <span class="cp-asterisk" aria-hidden="true">❋</span>
+                <span class="cp-line"></span>
+                <span class="cp-tiny" id="coverLeftTop">made with love</span>
+              </div>
+              <div class="cp-mini-row cp-mini-row--flip">
+                <span class="cp-tiny" id="coverLeftBottom">for all of you :3</span>
+                <span class="cp-line"></span>
+                <span class="cp-asterisk" aria-hidden="true">❋</span>
+              </div>
+            </div>
+            <div class="cover-postcard__divider" aria-hidden="true"></div>
+            <div class="cover-postcard__right">
+              <p class="cp-msg" id="coverRightMsg">
+                Happy-duppy new 2027, thank you for making memories with me. Please stay and I'll fill that happiness tank!!! *wink-wink*
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MIDDLE RIBBON STRIPS -->
+      <div class="cover-ribbons">
+        <span class="ribbon-strip ribbon-strip--rose" id="coverRibbonLeft">for, my dearest friends ?!</span>
+        <span class="ribbon-strip ribbon-strip--cream" id="coverRibbonRight">be ♡ ⁺‧₊˚ ⋆ ₊˚‧⁺ forever</span>
+      </div>
+
+      <!-- BOTTOM HALF: Dreamy pink silk aura + Lace doily heart -->
+      <section class="cover-bottom">
+        <div class="silk-glow" aria-hidden="true"></div>
+        <!-- Bottom white cross-stitch corners -->
+        <svg class="cs-corner cs-corner--bl" viewBox="0 0 120 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+            <path stroke-dasharray="2 3.5" d="M12,12 L12,90 C12,102 20,108 32,108 L108,108"/>
+            <path stroke-dasharray="1.8 4" d="M22,28 C22,60 32,72 48,72 C62,72 64,58 54,52 C44,46 36,56 42,66"/>
+            <path stroke-dasharray="1.8 4" d="M92,98 C60,98 48,88 48,72 C48,58 62,56 68,66 C74,76 64,84 54,78"/>
+          </g>
+        </svg>
+        <svg class="cs-corner cs-corner--br" viewBox="0 0 120 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+            <path stroke-dasharray="2 3.5" d="M12,12 L12,90 C12,102 20,108 32,108 L108,108"/>
+            <path stroke-dasharray="1.8 4" d="M22,28 C22,60 32,72 48,72 C62,72 64,58 54,52 C44,46 36,56 42,66"/>
+            <path stroke-dasharray="1.8 4" d="M92,98 C60,98 48,88 48,72 C48,58 62,56 68,66 C74,76 64,84 54,78"/>
+          </g>
+        </svg>
+
+        <span class="heart-cap heart-cap--tl" id="capTL">like.... a :&gt;</span>
+        <span class="heart-cap heart-cap--tr" id="capTR">(n), blooms.</span>
+        <span class="heart-cap heart-cap--bl" id="capBL">ma lovies</span>
+        <span class="heart-cap heart-cap--br" id="capBR">flowers!</span>
+
+        <!-- Ornate Lace Heart Frame with Portrait -->
+        <button class="lace-heart-wrap" id="openFromHeart" type="button" aria-label="Buka ucapan">
+          <!-- Ornate scalloped lace doily SVG behind the clipped photo -->
+          <svg class="lace-heart-svg" viewBox="0 0 360 340" aria-hidden="true">
+            <defs>
+              <filter id="laceShadow" x="-12%" y="-12%" width="124%" height="124%">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#9e4359" flood-opacity="0.22"/>
+              </filter>
+            </defs>
+            <g filter="url(#laceShadow)">
+              <!-- Outer scalloped lace silhouette -->
+              <path d="M180,326 C168,318 148,303 132,290 C114,276 92,262 72,243 C46,219 20,185 16,144 C11,94 42,40 94,28 C128,20 160,34 180,58 C200,34 232,20 266,28 C318,40 349,94 344,144 C340,185 314,219 288,243 C268,262 246,276 228,290 C212,303 192,318 180,326 Z"
+                fill="rgba(255,255,255,0.96)"/>
+              <!-- Scallop lace edge loops -->
+              <path d="M180,326 C168,318 148,303 132,290 C114,276 92,262 72,243 C46,219 20,185 16,144 C11,94 42,40 94,28 C128,20 160,34 180,58 C200,34 232,20 266,28 C318,40 349,94 344,144 C340,185 314,219 288,243 C268,262 246,276 228,290 C212,303 192,318 180,326 Z"
+                fill="none" stroke="rgba(255,255,255,0.98)" stroke-width="18" stroke-dasharray="1 18" stroke-linecap="round"/>
+              <!-- Delicate eyelet lace perforations -->
+              <path d="M180,308 C164,296 122,266 84,232 C56,207 34,174 30,140 C26,96 54,54 98,44 C128,37 158,52 180,76 C202,52 232,37 262,44 C306,54 334,96 330,140 C326,174 304,207 276,232 C238,266 196,296 180,308 Z"
+                fill="none" stroke="#ea9db0" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+              <path d="M180,295 C160,280 112,246 82,216 C60,194 46,166 44,136 C41,100 66,66 102,58 C130,52 158,66 180,90 C202,66 230,52 258,58 C294,66 319,100 316,136 C314,166 300,194 278,216 C248,246 200,280 180,295 Z"
+                fill="none" stroke="#e48ea3" stroke-width="6" stroke-dasharray="0.5 14" stroke-linecap="round" opacity="0.45"/>
+              <path d="M180,286 C158,270 108,236 82,206 C64,186 54,162 52,134 C50,104 72,76 104,69 C130,63 158,76 180,100 C202,76 230,63 256,69 C288,76 310,104 308,134 C306,162 296,186 278,206 C252,236 202,270 180,286 Z"
+                fill="none" stroke="#fff" stroke-width="5"/>
+            </g>
+          </svg>
+          <!-- Heart-cropped photo -->
+          <div class="lace-heart-photo">
+            <img id="coverHeartImg" src="photos/cover-heart.jpg" alt="Cover heart photo">
+          </div>
+        </button>
+
+        <button class="cover-cta" id="openLettersBtn" type="button">
+          <span id="coverCtaLabel">Open 25 Notes →</span>
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ SCREEN 2: SLIDE DECK (25 COQUETTE SCRAPBOOK SLIDES) ============ -->
+  <section class="screen screen--slides" id="slidesScreen" aria-label="Daftar ucapan" hidden>
+    <!-- Soft pastel background orbs -->
+    <div class="slides-bg" aria-hidden="true"></div>
+    <!-- Top bar (tiny back-to-cover link) -->
+    <button class="back-cover-btn" id="backToCoverBtn" type="button" aria-label="Kembali ke cover">
+      ← Cover
+    </button>
+    <!-- Slide viewport -->
+    <div class="deck-viewport" id="deckViewport">
+      <div class="deck-stage" id="deckStage">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+    <!-- Bottom floating navigation dock -->
+    <nav class="deck-nav" aria-label="Navigasi slide">
+      <button class="nav-pill nav-pill--arrow" id="prevBtn" type="button" aria-label="Slide sebelumnya">
+        ←
+      </button>
+      <button class="nav-pill nav-pill--index" id="openIndexBtn" type="button" aria-label="Cari nama">
+        <span class="nav-counter" id="slideCounter">1 / 25</span>
+        <span class="nav-dot" aria-hidden="true">·</span>
+        <span class="nav-search-label">Cari Nama</span>
+      </button>
+      <button class="nav-pill nav-pill--arrow" id="nextBtn" type="button" aria-label="Slide berikutnya">
+        →
+      </button>
+    </nav>
+  </section>
+
+  <!-- ============ SEARCH / INDEX MODAL ============ -->
+  <div class="index-modal" id="indexModal" hidden>
+    <div class="index-modal__backdrop" data-close-modal></div>
+    <div class="index-modal__card" role="dialog" aria-modal="true" aria-labelledby="indexModalTitle">
+      <div class="index-modal__head">
+        <div>
+          <p class="index-eyebrow">Find your letter</p>
+          <h2 class="index-title" id="indexModalTitle">Daftar Nama</h2>
+        </div>
+        <button class="index-close" type="button" data-close-modal aria-label="Tutup">×</button>
+      </div>
+      <div class="index-search-wrap">
+        <input type="search" id="nameSearchInput" placeholder="Ketik nama teman..." autocomplete="off">
+      </div>
+      <div class="index-list" id="nameIndexList" role="list"></div>
+    </div>
+  </div>
+
+  <!-- Data first, then script -->
+  <script src="data.js"></script>
+  <script src="script.js?v=3"></script>
+</body>
+</html>
