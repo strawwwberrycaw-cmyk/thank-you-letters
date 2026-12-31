@@ -201,13 +201,13 @@ const PEOPLE = [
   message:
     "thank you for being my bestie, mikhail! i'm so happy to have a cute little soul like you in my life. having you as a friend is something i'll always be grateful for. i hope happiness follows you wherever you go, and that life gives you countless reasons to smile. please stay the adorable person you are, and remember that you deserve all the love and good things this world has to offer!",
 },
-  {
-    name: "Friend 18",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "i'm so grateful i got to know you even better this year. thank you for never getting tired of listening to my rambling stories. i hope your heart feels light, loved, and peaceful all year long!",
-  },
+ {
+  name: "Biell",
+  photo: "photos/18-biell.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my friend, biell! i'm truly grateful to have you as my bestie and to have you as part of my life. i hope you know how much your presence means, even through the simplest moments. may life bring you endless happiness, genuine friendships, and beautiful opportunities. wishing you all the love and good things you deserve!",
+},
   {
     name: "Friend 19",
     photo: "",
