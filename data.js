@@ -181,12 +181,12 @@ const PEOPLE = [
       "even when we're both busy with our own lives, thank you for always making time to check in. it's such a simple thing, yet it makes me feel so appreciated. stay happy, stay healthy, and let's make even more memories next year!",
   },
   {
-    name: "Friend 15",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for believing in me even on days when i doubted myself. your sincere support genuinely kept me going. i hope all the hard work you're pouring into your dreams right now blooms into the most beautiful results!",
-  },
+  name: "Nayes",
+  photo: "photos/14-nayes.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, nay! i hope happiness always finds its way to you, even in the smallest and simplest moments. may life bring you beautiful surprises, genuine smiles, and all the good things you've been wishing for. i hope you feel loved, appreciated, and proud of yourself every day. you deserve a life filled with so much happiness!",
+},
   {
     name: "Friend 16",
     photo: "",
