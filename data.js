@@ -160,7 +160,7 @@ const PEOPLE = [
   name: "Sabian",
   photo: "photos/12-sabian.jpg.jpe",
   miniPhoto: MINI_PHOTO,
-  message: "Terima kasih, Sab! Aku sangat menghargaimu dan bangga dengan kerja kerasmu.",
+  message: "Thank you, Sab! I truly appreciate you and I'm so proud of your hard work. Keep believing in yourself, and never forget how far you've come. You deserve every good thing coming your way!",
 },
  {
   name: "Lili",
