@@ -195,12 +195,12 @@ const PEOPLE = [
     "thank you, cia! i'm grateful to have you as part of my journey. i hope life keeps giving you lovely reasons to smile, unexpected happiness, and moments that make your heart feel full. may everything you're working towards slowly find its way to you. wishing you so much happiness and all the good things in the world!",
 },
   {
-    name: "Friend 17",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for the patience, the random playlists, the honest talks, and the laughs that made my stomach hurt. you made 2026 genuinely softer and happier. take good care of yourself always!",
-  },
+  name: "Mikhail",
+  photo: "photos/17-mikhail.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my bestie, mikhail! i'm so happy to have a cute little soul like you in my life. having you as a friend is something i'll always be grateful for. i hope happiness follows you wherever you go, and that life gives you countless reasons to smile. please stay the adorable person you are, and remember that you deserve all the love and good things this world has to offer!",
+},
   {
     name: "Friend 18",
     photo: "",
