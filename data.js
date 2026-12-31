@@ -253,4 +253,48 @@ const PEOPLE = [
   message:
     "thank you for being my best friend, aksa! i honestly don't know how to put into words how grateful i am to have you in my life. thank you for being someone i can talk to, someone who listens to all my stories, random thoughts, complaints, and everything in between. thank you for always being such a good listener, for making me feel heard, and for giving me a safe space to be myself without having to pretend that everything is okay. your presence means more to me than you probably realize, and i'll always be thankful for the friendship we've built. i also want to thank you for all the effort you've put into everything you do. i know there are days when things get tiring, when you feel overwhelmed, or when everything doesn't go the way you planned, but i hope you never forget how hard you've worked and how far you've come. you've been doing so well, aksa, and i'm genuinely proud of you. please don't be too hard on yourself, okay? you don't have to be perfect or have everything figured out to be someone amazing. even on the days when you doubt yourself, i hope you remember that you're capable, strong, and so much more wonderful than you give yourself credit for. i hope life becomes kinder to you, that all your hard work leads you to beautiful things, and that you get to experience the happiness you've always deserved. may you meet people who listen to you just as sincerely as you listen to others, who appreciate you as much as you appreciate them, and who remind you that you never have to go through everything alone. thank you for being part of my life and for making this journey a little warmer and happier. i'll always be cheering for you, celebrating your little and big achievements, and wishing you nothing but the best. never stop believing in yourself, because you are doing amazing, and you will always be someone worth being proud of you, sa!",
 },
+  
+  {
+    name: "Max",
+    photo: "",
+    miniPhoto: MINI_PHOTO,
+    message:
+      "thank you for being part of my life, max! i'm genuinely grateful that our paths crossed and that i get to call you my friend. i hope you never forget how much your presence matters. may 2027 bring you new adventures, beautiful opportunities, genuine happiness, and countless reasons to smile. keep growing, keep dreaming, and always believe that good things are waiting for you. you deserve the best!",
+  },
+  {
+    name: "Hiroka",
+    photo: "",
+    miniPhoto: MINI_PHOTO,
+    message:
+      "hiroka, thank you for being one of the people who make this little journey of life more meaningful. friendship is such a lovely thing, and i'm happy to have shared a part of it with you. i hope 2027 feels gentle on your heart, brings you peace when things get difficult, and surrounds you with people who appreciate you. may your wishes slowly turn into reality. stay happy and keep being wonderful!",
+  },
+  {
+    name: "Cellyn",
+    photo: "",
+    miniPhoto: MINI_PHOTO,
+    message:
+      "thank you, cellyn, for being my friend and becoming part of my memories. even the simplest moments can become special when shared with good people, and i'm grateful for the moments we've had. i hope this new year gives you more confidence, exciting experiences, and happiness in the little things. may 2027 open beautiful doors for you and remind you that you are capable of so much. wishing you nothing but lovely days ahead!",
+  },
+  {
+    name: "Zelora",
+    photo: "",
+    miniPhoto: MINI_PHOTO,
+    message:
+      "zelora, i'm so thankful to have you as a friend. thank you for being part of this chapter of my life and for adding your own little color to it. i hope you always find reasons to laugh, people who make you feel safe, and places where you can truly be yourself. may 2027 be a year of healing, growth, unexpected blessings, and dreams coming true. please be kind to yourself and remember that you deserve beautiful things!",
+  },
+  {
+    name: "Van",
+    photo: "",
+    miniPhoto: MINI_PHOTO,
+    message:
+      "thank you for being my friend, van! i'm glad that life brought us together, and i hope you know that your presence is appreciated. here's to more laughter, random conversations, unforgettable memories, and good things coming our way. may 2027 bring you success in the things you work hard for, courage to try new things, and happiness that stays even on ordinary days. i hope this year becomes one of your favorite chapters!",
+  },
+  {
+    name: "Elle",
+    photo: "",
+    miniPhoto: MINI_PHOTO,
+    message:
+      "elle, thank you for being part of my life and for being a friend i can be grateful for. i hope you know that you deserve the same kindness and happiness that you give to the people around you. may 2027 bring you softer days, stronger faith in yourself, wonderful friendships, and opportunities that lead you closer to your dreams. whatever this year holds, i hope you face it with a happy heart. wishing you a year as lovely as you are!",
+  },
+
 ];
