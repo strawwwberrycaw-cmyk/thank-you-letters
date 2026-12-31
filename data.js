@@ -179,7 +179,7 @@ const PEOPLE = [
 },
   {
   name: "Nayes",
-  photo: "photos/14-nayes.jpg.jpe",
+  photo: "photos/15-nayes.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, nay! i hope happiness always finds its way to you, even in the smallest and simplest moments. may life bring you beautiful surprises, genuine smiles, and all the good things you've been wishing for. i hope you feel loved, appreciated, and proud of yourself every day. you deserve a life filled with so much happiness!",
