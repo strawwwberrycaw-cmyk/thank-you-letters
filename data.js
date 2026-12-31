@@ -24,8 +24,7 @@ const SITE_CONFIG = {
     recipientScript: "My Friends",
     leftTinyTop: "made with love",
     leftTinyBottom: "for all of you :3",
-    rightMessage:
-  "thank you, all of you, for being part of my life. i'm truly grateful to have you here, and i'll always cherish the memories we've made together. ♡",
+   rightMessage: "thank you, all of you, for being part of my life. i'm truly grateful to have you here, and i'll always cherish the memories we've made together. ♡",
     ribbonLeft: "for,   my dearest friends   ?!",
     ribbonRight: "be   ♡ ⁺‧₊˚ ⋆ ₊˚‧⁺   forever",
 
