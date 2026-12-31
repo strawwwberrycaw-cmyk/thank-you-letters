@@ -173,13 +173,13 @@ const PEOPLE = [
   message:
     "thank you for being my adorable bestie, lili! i'm so lucky to have you as my friend. you bring so much sweetness and joy in your own little way, and i'm really grateful for all the moments we've shared. i hope you always find reasons to smile, feel loved, and get everything your heart wishes for. stay cute, stay happy, and never forget how special you are to me!",
 },
-  {
-    name: "Friend 14",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "even when we're both busy with our own lives, thank you for always making time to check in. it's such a simple thing, yet it makes me feel so appreciated. stay happy, stay healthy, and let's make even more memories next year!",
-  },
+ {
+  name: "Yua",
+  photo: "photos/15-yua.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, yua! i'm really grateful to have crossed paths with you. even the simplest moments and little interactions mean more than you might think. i hope life brings you endless happiness, kind people, and beautiful things to look forward to. wishing you nothing but the best, always!",
+},
   {
   name: "Nayes",
   photo: "photos/14-nayes.jpg.jpe",
