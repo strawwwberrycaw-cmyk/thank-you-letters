@@ -118,11 +118,11 @@ const PEOPLE = [
       "thank you so much for being my kakak, kak keno! i'm genuinely so grateful to have a kakak like you who always looks out for me, listens, and makes everything feel warmer and safer. wishing you endless happiness and good things ahead—always proud to have you as my kakak ♡",
   },
   {
-    name: "Friend 6",
-    photo: "",
+    name: "Mikha",
+    photo: "photos/06-mikha.jpg",
     miniPhoto: MINI_PHOTO,
     message:
-      "thank you for your endless kindness and the way you always notice the little details about people around you. the small things you do mean way more than you realize. i hope 2027 spoils you with all the joy you deserve!",
+      "thank you so much for being my sahabat, mikha! having a sahabat like you who stays through every laugh, random talk, and hard day means the world to me. i'm so lucky to have you in my life—let's keep being sahabat forever ♡",
   },
   {
     name: "Friend 7",
