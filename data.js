@@ -244,17 +244,17 @@ const PEOPLE = [
     "thank you, ayra! i just want you to know how amazing you are. i admire how hard you work and how much effort you put into the things you do. i hope you never underestimate yourself or forget how capable you are. may all your hard work lead you to beautiful opportunities and everything you've been dreaming of. keep shining, keep going, and don't forget to be proud of yourself. you deserve every bit of happiness coming your way!",
 },
   {
-    name: "Friend 24",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for being effortlessly yourself and reminding me to do the same. being friends with you taught me that sincerity can always be felt. wishing you a sweeter, calmer, and deeply blessed year ahead!",
-  },
+  name: "Kak Cherine",
+  photo: "photos/24-kak-cherine.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, kak cherine! i'm really grateful to have you as part of my journey. i hope life always brings you happiness, gentle days, and beautiful opportunities. may every effort you put into the things you do lead you somewhere wonderful. keep smiling, keep growing, and never forget how much you deserve all the good things coming your way!",
+},
   {
-    name: "Friend 25",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "last but definitely not least—thank you for being an unforgettable part of my 2026. every conversation and memory with you will always hold a special place in my heart. cheers to staying happy, growing gently, and making even better memories in 2027!",
-  },
+  name: "Aksa",
+  photo: "photos/25-aksa.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my best friend, aksa! i honestly don't know how to put into words how grateful i am to have you in my life. thank you for being someone i can talk to, someone who listens to all my stories, random thoughts, complaints, and everything in between. thank you for always being such a good listener, for making me feel heard, and for giving me a safe space to be myself without having to pretend that everything is okay. your presence means more to me than you probably realize, and i'll always be thankful for the friendship we've built. i also want to thank you for all the effort you've put into everything you do. i know there are days when things get tiring, when you feel overwhelmed, or when everything doesn't go the way you planned, but i hope you never forget how hard you've worked and how far you've come. you've been doing so well, aksa, and i'm genuinely proud of you. please don't be too hard on yourself, okay? you don't have to be perfect or have everything figured out to be someone amazing. even on the days when you doubt yourself, i hope you remember that you're capable, strong, and so much more wonderful than you give yourself credit for. i hope life becomes kinder to you, that all your hard work leads you to beautiful things, and that you get to experience the happiness you've always deserved. may you meet people who listen to you just as sincerely as you listen to others, who appreciate you as much as you appreciate them, and who remind you that you never have to go through everything alone. thank you for being part of my life and for making this journey a little warmer and happier. i'll always be cheering for you, celebrating your little and big achievements, and wishing you nothing but the best. never stop believing in yourself, because you are doing amazing, and you will always be someone worth being proud of. i'm so lucky to call you my friend. love you, aksa!",
+},
 ];
