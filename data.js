@@ -170,19 +170,19 @@ const PEOPLE = [
   message:
     "thank you for being my adorable bestie, lili! i'm so lucky to have you as my friend. you bring so much sweetness and joy in your own little way, and i'm really grateful for all the moments we've shared. i hope you always find reasons to smile, feel loved, and get everything your heart wishes for. stay cute, stay happy, and never forget how special you are to me!",
 },
+    {
+  name: "Nayes",
+  photo: "photos/14-nayes.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, nay! i hope happiness always finds its way to you, even in the smallest and simplest moments. may life bring you beautiful surprises, genuine smiles, and all the good things you've been wishing for. i hope you feel loved, appreciated, and proud of yourself every day. you deserve a life filled with so much happiness!",
+},
  {
   name: "Yua",
   photo: "photos/15-yua.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, yua! i'm really grateful to have crossed paths with you. even the simplest moments and little interactions mean more than you might think. i hope life brings you endless happiness, kind people, and beautiful things to look forward to. wishing you nothing but the best, always!",
-},
-  {
-  name: "Nayes",
-  photo: "photos/14-nayes.jpg.jpe",
-  miniPhoto: MINI_PHOTO,
-  message:
-    "thank you, nay! i hope happiness always finds its way to you, even in the smallest and simplest moments. may life bring you beautiful surprises, genuine smiles, and all the good things you've been wishing for. i hope you feel loved, appreciated, and proud of yourself every day. you deserve a life filled with so much happiness!",
 },
  {
   name: "Cia",
@@ -228,7 +228,7 @@ const PEOPLE = [
 },
   {
   name: "Nathseia",
-  photo: "photos/22-nathseia-ian.jpg.jpe",
+  photo: "photos/22-nathseia.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, nathseia! you have such a sweet and warm presence, and i'm really grateful to have someone like you around. there's something so comforting about your kindness that makes people feel welcomed and appreciated. i hope the world gives you back all the warmth you share with others. may your days be filled with happiness, love, and little moments that make your heart feel at home!",
