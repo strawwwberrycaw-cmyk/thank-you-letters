@@ -111,11 +111,11 @@ const PEOPLE = [
       "thank you for always being so funny, nca. you never fail to make me laugh, and you're so sweet when you just go along and listen to me, it's honestly too cute. gemes deh! stay as adorable as you are, and may 2027 give you lots of reasons to laugh too ♡",
   },
   {
-    name: "Friend 5",
-    photo: "",
+    name: "Kak Keno",
+    photo: "photos/05-kak-keno.jpg",
     miniPhoto: MINI_PHOTO,
     message:
-      "honestly, i didn't expect us to grow this close this year, and i'm really glad we did. thank you for keeping me company, making me laugh, and always showing up when it mattered. don't be too hard on yourself—take your time and be proud of who you are!",
+      "thank you so much for being my kakak, kak keno! i'm genuinely so grateful to have a kakak like you who always looks out for me, listens, and makes everything feel warmer and safer. wishing you endless happiness and good things ahead—always proud to have you as my kakak ♡",
   },
   {
     name: "Friend 6",
