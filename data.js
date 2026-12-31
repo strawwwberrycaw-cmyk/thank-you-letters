@@ -222,13 +222,13 @@ const PEOPLE = [
   message:
     "thank you, elgara, for always being such a good listener. it means a lot to have someone who is willing to listen and make me feel heard. i truly appreciate your time, kindness, and the comfort that comes with being able to share things with you. i hope you receive the same kindness you give to others, and that life brings you endless happiness and beautiful things. you deserve to be heard and appreciated too!",
 },
-  {
-    name: "Friend 21",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for showing up, not just on the fun days, but also when things felt heavy and confusing. kindness like yours leaves a mark that lasts. may the new year open so many wonderful doors for you!",
-  },
+ {
+  name: "Miguel (Martin)",
+  photo: "photos/21-miguel-martin.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, miguel! honestly, you always manage to make me happy with your funny little ways and the random things you come up with. there's never a dull moment when you're around, and i genuinely appreciate that about you. thank you for bringing laughter and making ordinary moments feel more fun. i hope you stay happy, keep being your hilarious self, and always have plenty of reasons to laugh!",
+},
   {
     name: "Friend 22",
     photo: "",
