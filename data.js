@@ -153,12 +153,12 @@ const PEOPLE = [
     "thank you for being my friend, yaya! i'm genuinely grateful that our paths crossed and that i got to know you. thank you for being part of my 2026 and for all the little moments we've shared. i hope we can make more memories together. wishing you endless happiness, beautiful days, and all the good things you deserve. i'm really glad to have you as a friend!",
 },
   {
-    name: "Friend 11",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for being one of the people who made ordinary days feel so much brighter. from sending random memes to helping me out when i felt lost, i appreciate every single bit of it. wishing you endless good luck and good vibes ahead!",
-  },
+  name: "Kakak Echa",
+  photo: "photos/11-kakak-echa.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my kaka! i'm so grateful to have you as someone i can look up to and call my kaka. i hope life treats you gently, brings you countless reasons to smile, and gives you all the happiness you truly deserve. may your days always be filled with love, warmth, and beautiful little things. you deserve nothing but the best!",
+},
   {
     name: "Friend 12",
     photo: "",
