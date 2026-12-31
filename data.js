@@ -175,7 +175,7 @@ const PEOPLE = [
 },
  {
   name: "Yua",
-  photo: "photos/15-yua.jpg.jpe",
+  photo: "photos/14-yua.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, yua! i'm really grateful to have crossed paths with you. even the simplest moments and little interactions mean more than you might think. i hope life brings you endless happiness, kind people, and beautiful things to look forward to. wishing you nothing but the best, always!",
@@ -187,13 +187,13 @@ const PEOPLE = [
   message:
     "thank you, nay! i hope happiness always finds its way to you, even in the smallest and simplest moments. may life bring you beautiful surprises, genuine smiles, and all the good things you've been wishing for. i hope you feel loved, appreciated, and proud of yourself every day. you deserve a life filled with so much happiness!",
 },
-  {
-    name: "Friend 16",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you so much for always bringing positive vibes wherever you go. it feels so comforting to have a friend as warm and welcoming as you. may 2027 treat you with all the kindness you constantly give to others!",
-  },
+ {
+  name: "Cia My Cimol Bojot",
+  photo: "photos/16-cia.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, cia! i'm grateful to have you as part of my journey. i hope life keeps giving you lovely reasons to smile, unexpected happiness, and moments that make your heart feel full. may everything you're working towards slowly find its way to you. wishing you so much happiness and all the good things in the world!",
+},
   {
     name: "Friend 17",
     photo: "",
