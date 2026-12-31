@@ -160,12 +160,12 @@ const PEOPLE = [
     "thank you for being my kaka! i'm so grateful to have you as someone i can look up to and call my kaka. i hope life treats you gently, brings you countless reasons to smile, and gives you all the happiness you truly deserve. may your days always be filled with love, warmth, and beautiful little things. you deserve nothing but the best!",
 },
   {
-    name: "Friend 12",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for never pretending to be someone you're not and always keeping things real with me. honest friendships like ours are rare, and i truly treasure you. never doubt yourself, because you're way cooler than you think!",
-  },
+  name: "Sabian",
+  photo: "photos/12-sabian.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, sab! i just want you to know how much i appreciate you. you're doing amazing, and i'm genuinely proud of how hard you've been working. i hope you never forget how far you've come, even on the days when things feel difficult. keep believing in yourself, take a little time to rest, and don't be too hard on yourself. you deserve every good thing coming your way!",
+},
   {
     name: "Friend 13",
     photo: "",
