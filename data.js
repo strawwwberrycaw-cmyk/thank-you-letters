@@ -215,13 +215,13 @@ const PEOPLE = [
   message:
     "thank you for being my sweet bestie, irish! i'm so grateful to have someone as lovely as you in my life. your friendship is something i truly cherish, and i'm happy that we get to share a little part of this journey together. i hope life is always gentle with you, fills your days with warmth, and gives you countless reasons to smile. you deserve all the sweetest things in life!",
 },
-  {
-    name: "Friend 20",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for being the reason behind so many of my little smiles in 2026. your laugh is honestly contagious and your vibe is unmatched. never stop dreaming big—i'll always be cheering you on from right here!",
-  },
+ {
+  name: "Elgara",
+  photo: "photos/20-elgara.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, elgara, for always being such a good listener. it means a lot to have someone who is willing to listen and make me feel heard. i truly appreciate your time, kindness, and the comfort that comes with being able to share things with you. i hope you receive the same kindness you give to others, and that life brings you endless happiness and beautiful things. you deserve to be heard and appreciated too!",
+},
   {
     name: "Friend 21",
     photo: "",
