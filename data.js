@@ -25,9 +25,7 @@ const SITE_CONFIG = {
     leftTinyTop: "made with love",
     leftTinyBottom: "for all of you :3",
     rightMessage:
-      rightMessage:
   "thank you, all of you, for being part of my life. i'm truly grateful to have you here, and i'll always cherish the memories we've made together. ♡",
-    // Two middle ribbon dividers
     ribbonLeft: "for,   my dearest friends   ?!",
     ribbonRight: "be   ♡ ⁺‧₊˚ ⋆ ₊˚‧⁺   forever",
 
@@ -66,8 +64,8 @@ const SITE_CONFIG = {
   // ---- BACKGROUND MUSIC ----
   // Place your audio file at: audio/music.mp3
   music: {
-    src: "audio/music.mp3",
-    title: "Our 2026 Song",
+    src: "vidssave.com Coming Up Roses - Harry Styles _ Lirik Terjemahan Indonesia 48KBPS.mp3",
+title: "Coming Up Roses — Harry Styles",
     volume: 0.65,
     loopStart: 0,
     loopEnd: 0,
