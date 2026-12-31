@@ -166,13 +166,13 @@ const PEOPLE = [
   message:
     "thank you, sab! i just want you to know how much i appreciate you. you're doing amazing, and i'm genuinely proud of how hard you've been working. i hope you never forget how far you've come, even on the days when things feel difficult. keep believing in yourself, take a little time to rest, and don't be too hard on yourself. you deserve every good thing coming your way!",
 },
-  {
-    name: "Friend 13",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "honestly, every time we hang out or talk, my mood instantly shoots up! thank you so much for sharing your laughter, stories, and warmth throughout this year. may your 2027 be smooth, bright, and full of sweet surprises.",
-  },
+ {
+  name: "Lili",
+  photo: "photos/13-lili.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my adorable bestie, lili! i'm so lucky to have you as my friend. you bring so much sweetness and joy in your own little way, and i'm really grateful for all the moments we've shared. i hope you always find reasons to smile, feel loved, and get everything your heart wishes for. stay cute, stay happy, and never forget how special you are to me!",
+},
   {
     name: "Friend 14",
     photo: "",
