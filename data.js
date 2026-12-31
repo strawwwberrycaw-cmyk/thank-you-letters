@@ -223,19 +223,19 @@ const PEOPLE = [
     "thank you, elgara, for always being such a good listener. it means a lot to have someone who is willing to listen and make me feel heard. i truly appreciate your time, kindness, and the comfort that comes with being able to share things with you. i hope you receive the same kindness you give to others, and that life brings you endless happiness and beautiful things. you deserve to be heard and appreciated too!",
 },
  {
-  name: "Miguel (Martin)",
-  photo: "photos/21-miguel-martin.jpg.jpe",
+  name: "Miguel",
+  photo: "photos/21-miguel.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, miguel! honestly, you always manage to make me happy with your funny little ways and the random things you come up with. there's never a dull moment when you're around, and i genuinely appreciate that about you. thank you for bringing laughter and making ordinary moments feel more fun. i hope you stay happy, keep being your hilarious self, and always have plenty of reasons to laugh!",
 },
   {
-    name: "Friend 22",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "i'm genuinely so proud of all the progress you've made and everything you've overcome this year. thank you for letting me witness your journey as a friend. remember to celebrate your small wins too—you earned every single one!",
-  },
+  name: "Nathseia",
+  photo: "photos/22-nathseia.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, nathseia! you have such a sweet and warm presence, and i'm really grateful to have someone like you around. there's something so comforting about your kindness that makes people feel welcomed and appreciated. i hope the world gives you back all the warmth you share with others. may your days be filled with happiness, love, and little moments that make your heart feel at home!",
+},
   {
     name: "Friend 23",
     photo: "",
