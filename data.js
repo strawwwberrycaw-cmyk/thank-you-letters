@@ -236,13 +236,13 @@ const PEOPLE = [
   message:
     "thank you, nathseia! you have such a sweet and warm presence, and i'm really grateful to have someone like you around. there's something so comforting about your kindness that makes people feel welcomed and appreciated. i hope the world gives you back all the warmth you share with others. may your days be filled with happiness, love, and little moments that make your heart feel at home!",
 },
-  {
-    name: "Friend 23",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "thank you for all the warmth, the cheesy jokes that still make me crack up, and your genuine energy all year round. it's always effortless and fun being around you. may your next chapter be full of peace and exciting adventures!",
-  },
+ {
+  name: "Ayra",
+  photo: "photos/23-ayra.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you, ayra! i just want you to know how amazing you are. i admire how hard you work and how much effort you put into the things you do. i hope you never underestimate yourself or forget how capable you are. may all your hard work lead you to beautiful opportunities and everything you've been dreaming of. keep shining, keep going, and don't forget to be proud of yourself. you deserve every bit of happiness coming your way!",
+},
   {
     name: "Friend 24",
     photo: "",
