@@ -145,13 +145,13 @@ const PEOPLE = [
     message:
       "mou, thank you for being my sahabat through every quiet moment and every silly little adventure! life feels so much softer and brighter with a sahabat like you by my side. here's to making even more unforgettable memories together in 2027 ♡",
   },
-  {
-    name: "Friend 10",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "you always know how to calm my overthinking with just a few words, and i'll always be grateful for that. thank you for being such a safe space in 2026. i hope next year brings you gentle days, warm mornings, and quiet happiness.",
-  },
+ {
+  name: "Yaya",
+  photo: "photos/10-yaya.webp",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my friend, yaya! i'm genuinely grateful that our paths crossed and that i got to know you. thank you for being part of my 2026 and for all the little moments we've shared. i hope we can make more memories together. wishing you endless happiness, beautiful days, and all the good things you deserve. i'm really glad to have you as a friend!",
+},
   {
     name: "Friend 11",
     photo: "",
