@@ -125,11 +125,11 @@ const PEOPLE = [
       "thank you so much for being my sahabat, mikha! having a sahabat like you who stays through every laugh, random talk, and hard day means the world to me. i'm so lucky to have you in my life—let's keep being sahabat forever ♡",
   },
   {
-    name: "Friend 7",
-    photo: "",
+    name: "Ian",
+    photo: "photos/07-ian.jpg",
     miniPhoto: MINI_PHOTO,
     message:
-      "thank you for being the best partner in crime for both spontaneous plans and the ones we actually made happen. every chaotic moment with you turns into my favorite memory. never change—stay this real and this fun!",
+      "thank you so much for being my sahabat, ian! every chaotic moment, random joke, and honest talk with you always turns into one of my favorite memories. i'm really grateful to have a sahabat like you—stay this real and awesome always ♡",
   },
   {
     name: "Friend 8",
