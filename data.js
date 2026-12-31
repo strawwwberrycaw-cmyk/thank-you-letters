@@ -224,14 +224,14 @@ const PEOPLE = [
 },
  {
   name: "Miguel",
-  photo: "photos/21-miguel.jpg.jpe",
+  photo: "photos/21-miguel-martin.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, miguel! honestly, you always manage to make me happy with your funny little ways and the random things you come up with. there's never a dull moment when you're around, and i genuinely appreciate that about you. thank you for bringing laughter and making ordinary moments feel more fun. i hope you stay happy, keep being your hilarious self, and always have plenty of reasons to laugh!",
 },
   {
   name: "Nathseia",
-  photo: "photos/22-nathseia.jpg.jpe",
+  photo: "photos/22-nathseia-ian.jpg.jpe",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you, nathseia! you have such a sweet and warm presence, and i'm really grateful to have someone like you around. there's something so comforting about your kindness that makes people feel welcomed and appreciated. i hope the world gives you back all the warmth you share with others. may your days be filled with happiness, love, and little moments that make your heart feel at home!",
