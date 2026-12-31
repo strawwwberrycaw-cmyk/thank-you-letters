@@ -209,12 +209,12 @@ const PEOPLE = [
     "thank you for being my friend, biell! i'm truly grateful to have you as my bestie and to have you as part of my life. i hope you know how much your presence means, even through the simplest moments. may life bring you endless happiness, genuine friendships, and beautiful opportunities. wishing you all the love and good things you deserve!",
 },
   {
-    name: "Friend 19",
-    photo: "",
-    miniPhoto: MINI_PHOTO,
-    message:
-      "there's something really comforting about your presence, like everything is going to be alright somehow. thank you for being such a dependable and thoughtful friend. may you always be surrounded by kind souls too!",
-  },
+  name: "Irish",
+  photo: "photos/19-irish.jpg.jpe",
+  miniPhoto: MINI_PHOTO,
+  message:
+    "thank you for being my sweet bestie, irish! i'm so grateful to have someone as lovely as you in my life. your friendship is something i truly cherish, and i'm happy that we get to share a little part of this journey together. i hope life is always gentle with you, fills your days with warmth, and gives you countless reasons to smile. you deserve all the sweetest things in life!",
+},
   {
     name: "Friend 20",
     photo: "",
