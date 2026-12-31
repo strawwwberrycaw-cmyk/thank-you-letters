@@ -25,8 +25,8 @@ const SITE_CONFIG = {
     leftTinyTop: "made with love",
     leftTinyBottom: "for all of you :3",
     rightMessage:
-      "Happy-duppy new 2027, thank you for making memories with me. Please stay and I'll fill that happiness tank!!! *wink-wink*",
-
+      rightMessage:
+  "thank you, all of you, for being part of my life. i'm truly grateful to have you here, and i'll always cherish the memories we've made together. ♡",
     // Two middle ribbon dividers
     ribbonLeft: "for,   my dearest friends   ?!",
     ribbonRight: "be   ♡ ⁺‧₊˚ ⋆ ₊˚‧⁺   forever",
