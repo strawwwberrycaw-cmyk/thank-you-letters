@@ -139,11 +139,11 @@ const PEOPLE = [
       "aru, having a sahabat as gentle and genuinely kind as you is something i'll never take for granted. thank you for always treating me with so much care, patience, and warmth—may 2027 bring that same kindness right back to you tenfold ♡",
   },
   {
-    name: "Friend 9",
-    photo: "",
+    name: "Mou",
+    photo: "photos/09-mou.jpg",
     miniPhoto: MINI_PHOTO,
     message:
-      "thank you so much for all the midnight chats, the inside jokes only we understand, and your loyalty through it all. having a friend like you is genuinely a blessing. here's to even more reasons to smile wide next year!",
+      "mou, thank you for being my sahabat through every quiet moment and every silly little adventure! life feels so much softer and brighter with a sahabat like you by my side. here's to making even more unforgettable memories together in 2027 ♡",
   },
   {
     name: "Friend 10",
