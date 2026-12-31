@@ -284,7 +284,7 @@ const PEOPLE = [
 },
 {
   name: "Van",
-  photo: "photos/30-van.jpg.jpe",
+  photo: "photos/30-van.jpg",
   miniPhoto: MINI_PHOTO,
   message:
     "thank you for being my friend, van! i'm grateful that we crossed paths and got to become part of each other's memories. here's to more laughter, random moments, and stories we'll look back on someday. i hope 2027 becomes a year full of achievements, exciting beginnings, and happiness that stays even when life gets busy. may all your hard work pay off, may your plans fall into place, and may you always have a reason to be proud of yourself. wishing you nothing but the best!",
